@@ -1,4 +1,4 @@
-my-awesome-project/
+>my-awesome-project/
 │
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
@@ -13,4 +13,5 @@ my-awesome-project/
 ├── LICENSE
 ├── README.md
 └── CONTRIBUTING.md
+
 
